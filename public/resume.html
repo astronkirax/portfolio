@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Karthik Karra - Resume</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    @page { size: A4; margin: 0.45in 0.5in; }
+
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      color: #1a1a2e;
+      line-height: 1.45;
+      font-size: 11px;
+      background: #fff;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      padding-bottom: 12px;
+      border-bottom: 2.5px solid #2d3561;
+      margin-bottom: 14px;
+    }
+    .header h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #1a1a2e;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+    }
+    .header .subtitle {
+      font-size: 13px;
+      font-weight: 600;
+      color: #2d3561;
+      margin-bottom: 8px;
+    }
+    .header .contact {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      font-size: 10.5px;
+      color: #444;
+    }
+    .header .contact a {
+      color: #2d3561;
+      text-decoration: none;
+    }
+
+    /* Sections */
+    .section { margin-bottom: 14px; }
+    .section-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #fff;
+      background: #2d3561;
+      padding: 4px 10px;
+      margin-bottom: 8px;
+    }
+
+    /* Summary */
+    .summary {
+      font-size: 11px;
+      color: #333;
+      line-height: 1.55;
+    }
+
+    /* Two column layout */
+    .two-col {
+      display: flex;
+      gap: 24px;
+    }
+    .col-main { flex: 1; }
+    .col-side { width: 215px; flex-shrink: 0; }
+
+    /* Experience */
+    .exp-block { margin-bottom: 12px; }
+    .exp-block:last-child { margin-bottom: 0; }
+    .exp-role {
+      font-size: 12px;
+      font-weight: 700;
+      color: #1a1a2e;
+    }
+    .exp-company {
+      font-size: 11px;
+      font-weight: 600;
+      color: #2d3561;
+    }
+    .exp-meta {
+      font-size: 10px;
+      color: #666;
+      margin-bottom: 4px;
+    }
+    .exp-block ul {
+      padding-left: 14px;
+      margin: 0;
+    }
+    .exp-block li {
+      font-size: 10.5px;
+      color: #333;
+      margin-bottom: 2px;
+      line-height: 1.45;
+    }
+
+    /* Projects */
+    .proj-block { margin-bottom: 10px; }
+    .proj-block:last-child { margin-bottom: 0; }
+    .proj-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #1a1a2e;
+    }
+    .proj-subtitle {
+      font-size: 10px;
+      color: #2d3561;
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+    .proj-block p {
+      font-size: 10.5px;
+      color: #333;
+      line-height: 1.45;
+      margin-bottom: 3px;
+    }
+    .proj-tech {
+      font-size: 9.5px;
+      color: #555;
+      font-style: italic;
+    }
+
+    /* Skills */
+    .skill-row {
+      margin-bottom: 6px;
+    }
+    .skill-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 1px;
+    }
+    .skill-items {
+      font-size: 10px;
+      color: #444;
+      line-height: 1.45;
+    }
+
+    /* Education */
+    .edu-block { margin-bottom: 6px; }
+    .edu-block:last-child { margin-bottom: 0; }
+    .edu-degree {
+      font-size: 11px;
+      font-weight: 700;
+      color: #1a1a2e;
+    }
+    .edu-detail {
+      font-size: 10px;
+      color: #555;
+    }
+    .edu-score {
+      font-size: 10px;
+      font-weight: 600;
+      color: #2d3561;
+    }
+
+    /* Certifications */
+    .cert-item {
+      font-size: 10.5px;
+      color: #333;
+      margin-bottom: 3px;
+    }
+    .cert-item strong { color: #1a1a2e; }
+
+    /* Side sections */
+    .side-section { margin-bottom: 14px; }
+    .side-title {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #2d3561;
+      border-bottom: 1.5px solid #2d3561;
+      padding-bottom: 3px;
+      margin-bottom: 6px;
+    }
+    .side-item {
+      font-size: 10px;
+      color: #444;
+      margin-bottom: 3px;
+    }
+    .side-item strong {
+      color: #1a1a2e;
+      font-weight: 600;
+    }
+
+    /* Print button */
+    .print-btn {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      padding: 12px 28px;
+      background: #2d3561;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      z-index: 100;
+    }
+    .print-btn:hover { background: #1e244a; }
+    @media print {
+      .print-btn { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <button class="print-btn" onclick="window.print()">Save as PDF</button>
+
+  <!-- Header -->
+  <div class="header">
+    <h1>SAI KARTHIK KARRA</h1>
+    <div class="subtitle">AI Developer & Agentic Workflow Specialist</div>
+    <div class="contact">
+      <span>athreyasa007@gmail.com</span>
+      <span>+91 7569859456</span>
+      <span><a href="https://www.linkedin.com/in/saikarthik-karra/">linkedin.com/in/saikarthik-karra</a></span>
+      <span><a href="https://github.com/astronkirax">github.com/astronkirax</a></span>
+      <span><a href="https://astronkirax.github.io/Profile">astronkirax.github.io/Profile</a></span>
+    </div>
+  </div>
+
+  <!-- Summary -->
+  <div class="section">
+    <div class="section-title">Professional Summary</div>
+    <p class="summary">
+      AI Developer & Agentic Workflow Specialist with hands-on experience building production-grade AI systems, from autonomous agents to LLM-powered platforms serving real users. Skilled in designing multi-agent architectures, integrating LLM APIs (OpenAI, Claude, Gemini), and deploying scalable cloud infrastructure. Owns the full AI project lifecycle from prototyping and prompt engineering to cloud deployment and monitoring.
+    </p>
+  </div>
+
+  <!-- Two Column Layout -->
+  <div class="two-col">
+
+    <!-- Main Column -->
+    <div class="col-main">
+
+      <!-- Experience -->
+      <div class="section">
+        <div class="section-title">Experience</div>
+
+        <div class="exp-block">
+          <div class="exp-role">AI Developer</div>
+          <div class="exp-company">Satori XR</div>
+          <div class="exp-meta">Dec 2025 - Present | Hyderabad</div>
+          <ul>
+            <li>Architected the Agentic AI platform powering interactive 3D product experiences, enabling autonomous content generation and reducing manual effort</li>
+            <li>Designed and deployed multi-agent systems with tool-calling, ReAct reasoning, and orchestrated workflows handling complex user interactions</li>
+            <li>Integrated OpenAI, Claude, and Gemini APIs with optimized prompt engineering, reducing token costs while improving response quality</li>
+            <li>Delivered end-to-end AI features from prototype to production - including testing, monitoring, and iterative improvement based on user feedback</li>
+          </ul>
+        </div>
+
+        <div class="exp-block">
+          <div class="exp-role">Associate DevOps Engineer</div>
+          <div class="exp-company">Vunathi Technologies</div>
+          <div class="exp-meta">Jul 2025 - Nov 2025 | Hyderabad</div>
+          <ul>
+            <li>Deployed and managed Vunathi Capital and Novya applications on AWS, ensuring high availability and consistent uptime</li>
+            <li>Built CI/CD pipelines using GitHub Actions and Jenkins, cutting deployment time from hours to minutes</li>
+            <li>Configured AWS infrastructure (EC2, VPC, IAM, S3) with security best practices, supporting scalable production workloads</li>
+            <li>Automated routine operational workflows, reducing manual intervention and improving deployment reliability across environments</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Projects -->
+      <div class="section">
+        <div class="section-title">Projects</div>
+
+        <div class="proj-block">
+          <div class="proj-title">Agentic AI Platform - Satori XR</div>
+          <p>Led the AI architecture for Satori XR's flagship product, an agentic platform that autonomously generates and manages interactive 3D product experiences. Built multi-agent pipelines with tool-calling and ReAct reasoning to handle complex content workflows end-to-end.</p>
+          <div class="proj-tech">Tech: Python, FastAPI, OpenAI, Claude, LangChain, MongoDB, Docker, AWS</div>
+        </div>
+
+        <div class="proj-block">
+          <div class="proj-title">Startup Deployment - Novya & Vunathi Capital</div>
+          <p>Built the DevOps infrastructure for two startup products: Novya (AI-powered learning platform) and Vunathi Capital (AI-driven investment platform). Designed CI/CD pipelines, containerized services, and configured cloud infrastructure for reliable, scalable delivery.</p>
+          <div class="proj-tech">Tech: Azure App Service, GitHub Actions, Docker, Kubernetes, Jenkins</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Side Column -->
+    <div class="col-side">
+
+      <!-- Skills -->
+      <div class="side-section">
+        <div class="side-title">Skills</div>
+
+        <div class="skill-row">
+          <div class="skill-label">AI & LLM</div>
+          <div class="skill-items">OpenAI API, Claude API, Gemini, LangChain, Agentic AI, RAG, Prompt Engineering, Embeddings, Vector DBs</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">Backend</div>
+          <div class="skill-items">Python, FastAPI, MongoDB, MySQL, REST APIs, WebSockets</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">Cloud & DevOps</div>
+          <div class="skill-items">AWS, Azure, Docker, Kubernetes, GitHub Actions, Jenkins, Ansible, CI/CD</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">Data & ML</div>
+          <div class="skill-items">Machine Learning, Pandas, NumPy, Scikit-learn, Data Analytics, Tableau</div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="side-section">
+        <div class="side-title">Education</div>
+
+        <div class="edu-block">
+          <div class="edu-degree">BTech - CSE (AI & ML)</div>
+          <div class="edu-detail">Ideal Institute of Technology</div>
+          <div class="edu-detail">2021 - 2025</div>
+          <div class="edu-score">CGPA: 8.5</div>
+        </div>
+        <div class="edu-block">
+          <div class="edu-degree">Intermediate - MPC</div>
+          <div class="edu-detail">Aditya Junior College</div>
+          <div class="edu-detail">2019 - 2021</div>
+          <div class="edu-score">Score: 93.1%</div>
+        </div>
+        <div class="edu-block">
+          <div class="edu-degree">Secondary Education (10th)</div>
+          <div class="edu-detail">Aditya Talent School</div>
+          <div class="edu-detail">2018 - 2019</div>
+          <div class="edu-score">GPA: 10</div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="side-section">
+        <div class="side-title">Certifications</div>
+        <div class="cert-item"><strong>Machine Learning with Python</strong> - edX</div>
+        <div class="cert-item"><strong>Programming using Python</strong> - HackerRank</div>
+        <div class="cert-item"><strong>Introduction to AI</strong> - Skill Up</div>
+      </div>
+
+      <!-- Languages -->
+      <div class="side-section">
+        <div class="side-title">Languages</div>
+        <div class="side-item"><strong>English</strong> - Proficient</div>
+        <div class="side-item"><strong>Telugu</strong> - Native</div>
+        <div class="side-item"><strong>Hindi</strong> - Basic</div>
+      </div>
+
+      <!-- Interests -->
+      <div class="side-section">
+        <div class="side-title">Interests</div>
+        <div class="side-item">Tech & Finance Enthusiast</div>
+        <div class="side-item">Podcasts & Music</div>
+        <div class="side-item">Cricket</div>
+        <div class="side-item">Editing & Design</div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
