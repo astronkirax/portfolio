@@ -1,0 +1,35 @@
+---
+const education = [
+  {
+    degree: "BTech -CSE (AI & ML)",
+    institution: "Ideal Institute of Technology",
+    period: "2021 – 2025",
+    score: "CGPA: 8.5"
+  },
+  {
+    degree: "Intermediate -MPC",
+    institution: "Aditya Junior College",
+    period: "2019 – 2021",
+    score: "Score: 93.1%"
+  },
+  {
+    degree: "Secondary Education (10th)",
+    institution: "Aditya Talent School",
+    period: "2018 – 2019",
+    score: "GPA: 10"
+  }
+];
+---
+
+<section id="education" class="fade-in">
+  <h2 class="section-title">Education</h2>
+  <div class="edu-grid">
+    {education.map(edu => (
+      <div class="edu-card">
+        <h3>{edu.degree}</h3>
+        <p>{edu.institution} | {edu.period}</p>
+        <p class="score">{edu.score}</p>
+      </div>
+    ))}
+  </div>
+</section>

@@ -1,0 +1,16 @@
+---
+const certifications = [
+  { name: "Machine Learning with Python", issuer: "edX" },
+];
+---
+
+<section id="certifications" class="fade-in">
+  <h2 class="section-title">Certifications</h2>
+  <div class="cert-list">
+    {certifications.map(cert => (
+      <div class="cert-item">
+        <strong>{cert.name}</strong> -{cert.issuer}
+      </div>
+    ))}
+  </div>
+</section>

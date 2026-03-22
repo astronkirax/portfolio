@@ -1,0 +1,49 @@
+---
+const projects = [
+  {
+    title: "Agentic AI Platform - Satori XR",
+    description: "Led the AI architecture for an agentic platform that autonomously generates and manages interactive 3D product experiences. Built multi-agent pipelines with tool-calling and ReAct reasoning, enabling end-to-end automation of content workflows.",
+    tech: ["Agentic AI", "LLM APIs", "Python", "Multi-Agent Systems", "Cloud"],
+    url: "https://satorixr.ai/agentic-ai",
+  },
+  {
+    title: "Liaison - AI-Powered Legal Intelligence Platform",
+    description: "Built the AI backend for a legal intelligence platform. Designed agentic workflows for document analysis, automated compliance checks, and AI-powered legal research. Developed FastAPI services with MongoDB for scalable document processing.",
+    tech: ["Next.js", "AI Agents", "FastAPI", "MongoDB", "LLM Integration"],
+    url: "https://liaison.co.in/",
+  },
+  {
+    title: "5xFuture - AI-Enhanced Web Platform",
+    description: "Developed an AI-integrated web platform with a custom AI mode that enables intelligent, context-aware user interactions. Designed the agentic workflow layer powering dynamic content generation and real-time AI assistance.",
+    tech: ["AI Mode", "Agentic AI", "Web Development", "LLM Integration"],
+    url: "https://5xfuture.in/",
+  },
+  {
+    title: "Novya - AI-Powered Learning Platform",
+    description: "Architected and deployed a personalized AI learning platform on Azure with containerized microservices. Set up automated CI/CD with GitHub Actions, Dockerized the full stack, and orchestrated with Kubernetes for high availability.",
+    tech: ["Azure App Service", "Docker", "Kubernetes", "GitHub Actions", "AI/ML"],
+    github: "https://github.com/astronkirax/novya_fullstack",
+  },
+];
+---
+
+<section id="projects" class="fade-in">
+  <h2 class="section-title">Key Projects</h2>
+  {projects.map(project => (
+    <div class="project-card">
+      <div class="project-header">
+        <h3>{project.title}</h3>
+        {(project.url || project.github) && (
+          <div class="project-links">
+            {project.url && <a href={project.url} target="_blank" rel="noopener noreferrer">Live ↗</a>}
+            {project.github && <a href={project.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a>}
+          </div>
+        )}
+      </div>
+      <p>{project.description}</p>
+      <div class="project-tech">
+        {project.tech.map(t => <span>{t}</span>)}
+      </div>
+    </div>
+  ))}
+</section>

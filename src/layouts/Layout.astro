@@ -1,0 +1,78 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Sai Karthik Karra | AI & Agentic Workflow Specialist",
+  description = "AI Developer & Agentic Workflow Specialist building autonomous AI agents, LLM-powered applications, and end-to-end AI solutions. Skilled in Python, FastAPI, AWS, Docker, and multi-agent systems."
+} = Astro.props;
+
+const siteUrl = "https://astronkirax.github.io/profile";
+const ogImage = `${siteUrl}/og-image.svg`;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={siteUrl} />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={siteUrl} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={ogImage} />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImage} />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/profile/favicon.svg" />
+
+  <!-- Prevent flash of wrong theme -->
+  <script is:inline>
+    (function() {
+      const theme = localStorage.getItem('theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sai Karthik Karra",
+    "jobTitle": "AI & Agentic Workflow Specialist",
+    "url": siteUrl,
+    "email": "athreyasa007@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/saikarthik-karra/",
+      "https://github.com/astronkirax"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Satori XR"
+    },
+    "knowsAbout": [
+      "Artificial Intelligence", "Agentic AI", "LLM Integration",
+      "Python", "FastAPI", "AWS", "Docker", "Kubernetes"
+    ]
+  })} />
+
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <slot />
+</body>
+</html>

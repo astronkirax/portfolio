@@ -1,0 +1,91 @@
+---
+const services = [
+  {
+    id: "agentic",
+    title: "Agentic AI Workflows",
+    description: "Multi-agent orchestration, autonomous task execution, ReAct agents, tool-calling agents, planning & reasoning systems."
+  },
+  {
+    id: "llm",
+    title: "LLM Integration",
+    description: "OpenAI, Claude, Gemini API integration. Prompt engineering, function calling, streaming responses, token optimization."
+  },
+  {
+    id: "rag",
+    title: "RAG Pipelines",
+    description: "Retrieval-Augmented Generation systems, vector databases, document processing, semantic search, knowledge bases."
+  },
+  {
+    id: "chatbot",
+    title: "AI Chatbots & Assistants",
+    description: "Custom conversational agents, domain-specific AI assistants, customer support bots, internal productivity tools."
+  },
+  {
+    id: "backend",
+    title: "Backend & API Development",
+    description: "FastAPI backends, MongoDB/MySQL databases, RESTful APIs, webhook integrations, scalable microservices."
+  },
+  {
+    id: "cloud",
+    title: "Cloud Deployment & DevOps",
+    description: "AWS & Azure deployment, Docker/Kubernetes, CI/CD pipelines, monitoring, auto-scaling, production-grade infrastructure."
+  }
+];
+---
+
+<section id="services" class="fade-in">
+  <h2 class="section-title">Areas of Expertise</h2>
+  <div class="services-grid">
+    {services.map(service => (
+      <div class="service-card">
+        <div class="service-icon" aria-hidden="true">
+          {service.id === "agentic" && (
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a4 4 0 0 1 4 4v1a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V6a4 4 0 0 1 4-4z"/>
+              <path d="M9 8v1a3 3 0 0 0 6 0V8"/>
+              <path d="M12 12v2"/>
+              <path d="M8 22h8"/>
+              <path d="M12 14a5 5 0 0 0-5 5v3h10v-3a5 5 0 0 0-5-5z"/>
+              <circle cx="10" cy="5.5" r="0.5" fill="var(--accent)"/>
+              <circle cx="14" cy="5.5" r="0.5" fill="var(--accent)"/>
+            </svg>
+          )}
+          {service.id === "llm" && (
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+            </svg>
+          )}
+          {service.id === "rag" && (
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              <line x1="8" y1="7" x2="16" y2="7"/>
+              <line x1="8" y1="11" x2="14" y2="11"/>
+            </svg>
+          )}
+          {service.id === "chatbot" && (
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              <line x1="8" y1="9" x2="16" y2="9"/>
+              <line x1="8" y1="13" x2="13" y2="13"/>
+            </svg>
+          )}
+          {service.id === "backend" && (
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"/>
+              <polyline points="8 6 2 12 8 18"/>
+              <line x1="14" y1="4" x2="10" y2="20"/>
+            </svg>
+          )}
+          {service.id === "cloud" && (
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+            </svg>
+          )}
+        </div>
+        <h3>{service.title}</h3>
+        <p>{service.description}</p>
+      </div>
+    ))}
+  </div>
+</section>
