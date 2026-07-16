@@ -1,4 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="6" fill="#6c63ff"/>
-  <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="18" fill="white">SK</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c2321"/>
+      <stop offset="1" stop-color="#141a38"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="64" height="64" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#r)">
+    <rect width="64" height="64" fill="url(#bg)"/>
+    <!-- soft glow -->
+    <circle cx="32" cy="20" r="26" fill="#2dd4bf" opacity="0.10"/>
+
+    <!-- shoulders -->
+    <path d="M13 60c0-11 8.5-18 19-18s19 7 19 18v6H13z" fill="url(#acc)"/>
+    <!-- neck -->
+    <rect x="27.5" y="34" width="9" height="10" rx="4.5" fill="#e9f1f0"/>
+    <!-- head -->
+    <circle cx="32" cy="27" r="11" fill="#eef4f3"/>
+    <!-- hair -->
+    <path d="M21.5 27c0-7 4.7-11.5 10.5-11.5S42.5 20 42.5 27c-2-1.2-3-3.4-3.3-5.6-2.4 2.3-6.6 3.4-11.8 3.2-1.4-.05-2.6.9-2.9 2.4-.2 1-.02 2 .5 3-1.9-.5-3.3-1.6-3.5-3z" fill="#1b2440"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="63" height="63" rx="15.5" fill="none" stroke="#2dd4bf" stroke-opacity="0.35"/>
 </svg>
