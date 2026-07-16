@@ -2,8 +2,8 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 // GitHub Pages project site base path. Must equal '/<repo-name>/'.
-// Repo is "Profile" -> live at https://astronkirax.github.io/Profile
+// Repo is "portfolio" -> live at https://astronkirax.github.io/portfolio
 export default defineConfig({
-  base: '/Profile/',
+  base: '/portfolio/',
   plugins: [react()],
 });

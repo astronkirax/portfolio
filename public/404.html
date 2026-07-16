@@ -7,9 +7,9 @@
       // GitHub Pages SPA fallback.
       // This site routes with ?tab=<id>, so query-param deep links already
       // resolve to index.html. This only catches stray PATH segments
-      // (e.g. /Profile/projects) and redirects them to /Profile/?tab=projects.
+      // (e.g. /portfolio/projects) and redirects them to /portfolio/?tab=projects.
       (function () {
-        var base = '/Profile/';
+        var base = '/portfolio/';
         var path = window.location.pathname;
         var rest = path.indexOf(base) === 0 ? path.slice(base.length) : '';
         var seg = rest.replace(/\/+$/, '').split('/')[0];
